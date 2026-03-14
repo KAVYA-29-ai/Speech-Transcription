@@ -1,0 +1,23 @@
+{
+  "clip_id": "clip_19",
+  "filename": "clip_19_Meera_week4.wav",
+  "raw_text": "मैंने आज कविता सीखी स्कूल में बहुत अच्छी है",
+  "word_count": 9,
+  "unique_words": [
+    "अच्छी",
+    "आज",
+    "कविता",
+    "बहुत",
+    "में",
+    "मैंने",
+    "सीखी",
+    "स्कूल",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Meera",
+  "week": 4,
+  "recorded_at": "2026-01-27T00:00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "clip_id": "clip_18",
+  "filename": "clip_18_Rohan_week4.wav",
+  "raw_text": "कल परीक्षा है मैं पढ़ रहा रात को",
+  "word_count": 8,
+  "unique_words": [
+    "कल",
+    "को",
+    "पढ़",
+    "परीक्षा",
+    "मैं",
+    "रहा",
+    "रात",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Rohan",
+  "week": 4,
+  "recorded_at": "2026-01-27T00:00:00"
+}

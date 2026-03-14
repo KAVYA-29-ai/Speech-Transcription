@@ -1,0 +1,19 @@
+{
+  "clip_id": "clip_02",
+  "filename": "clip_02_Priya_week1.wav",
+  "raw_text": "पानी दो प्यास लगी है",
+  "word_count": 5,
+  "unique_words": [
+    "दो",
+    "पानी",
+    "प्यास",
+    "लगी",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Priya",
+  "week": 1,
+  "recorded_at": "2026-01-06T00:00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "clip_id": "clip_01",
+  "filename": "clip_01_Aarav_week1.wav",
+  "raw_text": "मुझे खाना खाना है आज घर पर",
+  "word_count": 7,
+  "unique_words": [
+    "आज",
+    "खाना",
+    "घर",
+    "पर",
+    "मुझे",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Aarav",
+  "week": 1,
+  "recorded_at": "2026-01-06T00:00:00"
+}

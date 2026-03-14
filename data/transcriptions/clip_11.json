@@ -1,0 +1,24 @@
+{
+  "clip_id": "clip_11",
+  "filename": "clip_11_Aarav_week3.wav",
+  "raw_text": "स्कूल में आज बहुत मजा आया मेरे दोस्त भी थे",
+  "word_count": 10,
+  "unique_words": [
+    "आज",
+    "आया",
+    "थे",
+    "दोस्त",
+    "बहुत",
+    "भी",
+    "मजा",
+    "में",
+    "मेरे",
+    "स्कूल"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Aarav",
+  "week": 3,
+  "recorded_at": "2026-01-20T00:00:00"
+}

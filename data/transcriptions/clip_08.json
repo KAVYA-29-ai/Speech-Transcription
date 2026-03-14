@@ -1,0 +1,18 @@
+{
+  "clip_id": "clip_08",
+  "filename": "clip_08_Rohan_week2.wav",
+  "raw_text": "क्रिकेट खेलना है अभी",
+  "word_count": 4,
+  "unique_words": [
+    "अभी",
+    "क्रिकेट",
+    "खेलना",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Rohan",
+  "week": 2,
+  "recorded_at": "2026-01-13T00:00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "clip_id": "clip_16",
+  "filename": "clip_16_Aarav_week4.wav",
+  "raw_text": "आज किताब पढ़ी और चित्र भी बनाया बहुत अच्छा था",
+  "word_count": 10,
+  "unique_words": [
+    "अच्छा",
+    "आज",
+    "और",
+    "किताब",
+    "चित्र",
+    "था",
+    "पढ़ी",
+    "बनाया",
+    "बहुत",
+    "भी"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Aarav",
+  "week": 4,
+  "recorded_at": "2026-01-27T00:00:00"
+}

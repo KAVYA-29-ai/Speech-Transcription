@@ -1,0 +1,21 @@
+{
+  "clip_id": "clip_05",
+  "filename": "clip_05_Arjun_week1.wav",
+  "raw_text": "भूख लगी है कुछ खाने को दो",
+  "word_count": 7,
+  "unique_words": [
+    "कुछ",
+    "को",
+    "खाने",
+    "दो",
+    "भूख",
+    "लगी",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Arjun",
+  "week": 1,
+  "recorded_at": "2026-01-06T00:00:00"
+}

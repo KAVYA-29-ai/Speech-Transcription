@@ -1,0 +1,21 @@
+{
+  "clip_id": "clip_13",
+  "filename": "clip_13_Rohan_week3.wav",
+  "raw_text": "होमवर्क हो गया मेरा अब खेलने जाऊँगा",
+  "word_count": 7,
+  "unique_words": [
+    "अब",
+    "खेलने",
+    "गया",
+    "जाऊँगा",
+    "मेरा",
+    "हो",
+    "होमवर्क"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Rohan",
+  "week": 3,
+  "recorded_at": "2026-01-20T00:00:00"
+}

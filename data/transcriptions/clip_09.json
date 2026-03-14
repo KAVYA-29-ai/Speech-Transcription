@@ -1,0 +1,19 @@
+{
+  "clip_id": "clip_09",
+  "filename": "clip_09_Meera_week2.wav",
+  "raw_text": "सहेली आज आएगी घर पर",
+  "word_count": 5,
+  "unique_words": [
+    "आएगी",
+    "आज",
+    "घर",
+    "पर",
+    "सहेली"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Meera",
+  "week": 2,
+  "recorded_at": "2026-01-13T00:00:00"
+}

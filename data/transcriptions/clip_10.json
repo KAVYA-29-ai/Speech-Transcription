@@ -1,0 +1,21 @@
+{
+  "clip_id": "clip_10",
+  "filename": "clip_10_Arjun_week2.wav",
+  "raw_text": "कहानी सुनाओ रात को सोने से पहले",
+  "word_count": 7,
+  "unique_words": [
+    "कहानी",
+    "को",
+    "पहले",
+    "रात",
+    "सुनाओ",
+    "से",
+    "सोने"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Arjun",
+  "week": 2,
+  "recorded_at": "2026-01-13T00:00:00"
+}

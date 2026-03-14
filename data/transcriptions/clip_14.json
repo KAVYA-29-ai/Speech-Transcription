@@ -1,0 +1,20 @@
+{
+  "clip_id": "clip_14",
+  "filename": "clip_14_Meera_week3.wav",
+  "raw_text": "रंग-बिरंगी पतंग उड़ाई आसमान में",
+  "word_count": 6,
+  "unique_words": [
+    "आसमान",
+    "उड़ाई",
+    "पतंग",
+    "बिरंगी",
+    "में",
+    "रंग"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Meera",
+  "week": 3,
+  "recorded_at": "2026-01-20T00:00:00"
+}

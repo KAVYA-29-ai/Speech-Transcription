@@ -1,0 +1,22 @@
+{
+  "clip_id": "clip_12",
+  "filename": "clip_12_Priya_week3.wav",
+  "raw_text": "मेरी गुड़िया कहाँ गई मुझे नहीं मिल रही",
+  "word_count": 8,
+  "unique_words": [
+    "कहाँ",
+    "गई",
+    "गुड़िया",
+    "नहीं",
+    "मिल",
+    "मुझे",
+    "मेरी",
+    "रही"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Priya",
+  "week": 3,
+  "recorded_at": "2026-01-20T00:00:00"
+}

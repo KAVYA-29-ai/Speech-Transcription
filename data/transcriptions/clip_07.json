@@ -1,0 +1,20 @@
+{
+  "clip_id": "clip_07",
+  "filename": "clip_07_Priya_week2.wav",
+  "raw_text": "मम्मी पापा मैं बाजार जाऊँगी कल",
+  "word_count": 6,
+  "unique_words": [
+    "कल",
+    "जाऊँगी",
+    "पापा",
+    "बाजार",
+    "मम्मी",
+    "मैं"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Priya",
+  "week": 2,
+  "recorded_at": "2026-01-13T00:00:00"
+}

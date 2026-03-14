@@ -1,0 +1,18 @@
+{
+  "clip_id": "clip_03",
+  "filename": "clip_03_Rohan_week1.wav",
+  "raw_text": "दूध नहीं पीना मुझे",
+  "word_count": 4,
+  "unique_words": [
+    "दूध",
+    "नहीं",
+    "पीना",
+    "मुझे"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Rohan",
+  "week": 1,
+  "recorded_at": "2026-01-06T00:00:00"
+}

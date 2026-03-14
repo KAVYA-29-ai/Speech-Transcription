@@ -1,0 +1,25 @@
+{
+  "clip_id": "clip_17",
+  "filename": "clip_17_Priya_week4.wav",
+  "raw_text": "आज हमने बगीचे में फूल लगाए बहुत सुंदर लग रहा है",
+  "word_count": 11,
+  "unique_words": [
+    "आज",
+    "फूल",
+    "बगीचे",
+    "बहुत",
+    "में",
+    "रहा",
+    "लग",
+    "लगाए",
+    "सुंदर",
+    "हमने",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Priya",
+  "week": 4,
+  "recorded_at": "2026-01-27T00:00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "clip_id": "clip_15",
+  "filename": "clip_15_Arjun_week3.wav",
+  "raw_text": "आज बारिश हुई और मैं भीग गया मजा आया",
+  "word_count": 9,
+  "unique_words": [
+    "आज",
+    "आया",
+    "और",
+    "गया",
+    "बारिश",
+    "भीग",
+    "मजा",
+    "मैं",
+    "हुई"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Arjun",
+  "week": 3,
+  "recorded_at": "2026-01-20T00:00:00"
+}

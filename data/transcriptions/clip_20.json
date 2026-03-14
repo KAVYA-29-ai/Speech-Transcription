@@ -1,0 +1,21 @@
+{
+  "clip_id": "clip_20",
+  "filename": "clip_20_Arjun_week4.wav",
+  "raw_text": "मेरा जन्मदिन आने वाला है मिलेगा क्या",
+  "word_count": 7,
+  "unique_words": [
+    "आने",
+    "क्या",
+    "जन्मदिन",
+    "मिलेगा",
+    "मेरा",
+    "वाला",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Arjun",
+  "week": 4,
+  "recorded_at": "2026-01-27T00:00:00"
+}

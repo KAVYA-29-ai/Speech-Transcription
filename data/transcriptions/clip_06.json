@@ -1,0 +1,22 @@
+{
+  "clip_id": "clip_06",
+  "filename": "clip_06_Aarav_week2.wav",
+  "raw_text": "मम्मी मुझे बाहर जाना है खेलने के लिए",
+  "word_count": 8,
+  "unique_words": [
+    "के",
+    "खेलने",
+    "जाना",
+    "बाहर",
+    "मम्मी",
+    "मुझे",
+    "लिए",
+    "है"
+  ],
+  "model_backend": "whisper",
+  "model_name": "small",
+  "language": "hi",
+  "child": "Aarav",
+  "week": 2,
+  "recorded_at": "2026-01-13T00:00:00"
+}
